@@ -1,0 +1,55 @@
+basics(1-2 days)
+syntax and variables,
+data types(int,float,string,bool),
+operators,
+control structures(if,for,while)
+
+Data stuctures(3-8 days)
+Listi,tuples,dictionaries,sets
+
+
+Functions(9-12 days)
+Defining and calling funtions,
+arguments and return values,
+lambda funtions,
+scope and recursion
+
+Modules & packages(13-15 days)
+imporing modules,
+standard library,
+creating packages,
+virtual environments
+
+file handling(16-19 days)
+
+reading and writing files,
+working with json and csv
+
+Error handling
+
+Try,except,finally
+Custom exceptions
+
+(OOP)(20-25 days)
+classes and objects,
+inheritance,
+polymorphism,
+encapsulation
+
+Advanced topics(26-30 days)
+List comprehensions,
+generators and iterations,
+decorators,
+context managers  
+
+==========************************==========
+
+
+
+
+
+
+
+
+
+
